@@ -1,0 +1,65 @@
+# Catalogue centralisé des projets du portfolio.
+# Pour ajouter un projet : copier une entrée, renseigner les champs FR/EN,
+# choisir un statut réel et ne publier que des preuves vérifiables.
+- id: jikjikoox
+  title: "JikJikoox"
+  subtitle: "Marketplace & écosystème e-commerce"
+  category: ecommerce
+  status: initiative
+  role: "Fondateur & Lead Developer"
+  period: "Depuis 2020"
+  summary_fr: "Projet sénégalais créé pour valoriser les produits locaux et faciliter leur commercialisation en ligne. Le périmètre présenté comprend une marketplace web, une interface d’administration et une composante logistique."
+  summary_en: "A Senegalese venture created to promote local products and support online sales. The described scope includes a web marketplace, an administration interface, and a logistics component."
+  proof_fr: "Les liens publics donnent accès aux points d’entrée de la marketplace et de l’administration. Ils ne garantissent pas que chaque intégration ou fonctionnalité soit actuellement active."
+  proof_en: "Public links provide entry points to the marketplace and administration interface. They do not guarantee that every integration or feature is currently active."
+  technologies: ["JavaScript / TypeScript", "Supabase", "PostgreSQL", "SQL", "GitHub"]
+  links:
+    - label: "Marketplace"
+      url: "https://www.jikjikoox.com"
+    - label: "Administration"
+      url: "https://www.admin.jikjikoox.com"
+- id: amabusiness
+  title: "AmaBusiness"
+  subtitle: "Gestion d’entreprise modulaire"
+  category: software
+  status: development
+  role: "Fondateur & porteur du produit"
+  period: "Projet en cours"
+  summary_fr: "Plateforme initiée par HardSoft Technologies pour accompagner les PME dans leurs opérations, avec une approche modulaire adaptée aux métiers et aux réalités locales. Les travaux couvrent les parcours métier, l’architecture locale/cloud, le multi-entreprise, le mode hors connexion et la préparation d’un installateur Windows."
+  summary_en: "A platform initiated by HardSoft Technologies to support SME operations through a modular approach adapted to business types and local needs. Work covers business workflows, local/cloud architecture, multi-company requirements, offline operation, and preparation of a Windows installer."
+  proof_fr: "La matrice CI du diagnostic de l’installateur a réussi sur neuf environnements. La validation sur un poste client Windows 11 réel reste à effectuer. L’installateur complet n’est pas déclaré livré."
+  proof_en: "The installer diagnostic CI matrix passed across nine environments. Validation on a real Windows 11 client PC remains pending. The complete installer is not claimed as delivered."
+  technologies: ["Next.js", "TypeScript", "PostgreSQL", "Supabase", "Rust / Tauri (chantier installateur)"]
+  links:
+    - label: "Dépôt AmaBusiness (accès restreint)"
+      url: "https://github.com/cherifadiatta-hardsoft/AmaBusiness"
+    - label: "Laboratoire CI installateur"
+      url: "https://github.com/cherifadiatta-hardsoft/AmaBusiness-Installer-CI"
+- id: hardsoft-technologies
+  title: "HardSoft Technologies"
+  subtitle: "Entreprise de services numériques"
+  category: company
+  status: ongoing
+  role: "Fondateur / Directeur général"
+  period: "Depuis 2017"
+  summary_fr: "Entreprise de services numériques dirigée depuis 2017. Ses domaines d’activité couvrent le développement web, la maintenance et le support IT, les systèmes et réseaux, l’hébergement, la communication digitale et l’accompagnement de projets."
+  summary_en: "A digital services company led since 2017. Its areas of work include web development, IT maintenance and support, systems and networks, hosting, digital communication, and project support."
+  proof_fr: "Les missions, références et résultats détaillés seront ajoutés au catalogue au fur et à mesure de leur documentation."
+  proof_en: "Detailed assignments, references, and outcomes will be added to the catalogue as supporting information is documented."
+  technologies: ["Développement web", "Systèmes & réseaux", "Support IT", "Communication digitale"]
+  links:
+    - label: "Profil GitHub"
+      url: "https://github.com/cherifadiatta-hardsoft"
+- id: geonum
+  title: "GeoNum"
+  subtitle: "Exploration / prototype"
+  category: innovation
+  status: prototype
+  role: "Projet exploratoire"
+  period: "Prototype"
+  summary_fr: "Exploration autour d’un concept numérique. Le projet est volontairement présenté comme un prototype et non comme un service opérationnel."
+  summary_en: "An exploration of a digital concept. The project is intentionally presented as a prototype, not as an operational service."
+  proof_fr: "Une fiche détaillée sera publiée lorsque le périmètre, les démonstrations et les éléments de preuve seront documentés."
+  proof_en: "A detailed case study will be published once the scope, demonstrations, and supporting evidence are documented."
+  technologies: []
+  links: []
