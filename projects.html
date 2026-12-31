@@ -1,0 +1,60 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Catalogue des projets de Cherif Alioune Diatta : logiciels, e-commerce, innovation et services numériques.">
+<meta name="author" content="Cherif Alioune Diatta">
+<meta name="robots" content="index,follow">
+<title>Projets | Cherif Alioune Diatta</title>
+<style>
+:root{--navy:#0F172A;--cyan:#06B6D4;--gold:#D6A84B;--paper:#F6F8FA;--ink:#17212B;--muted:#5B6874;--line:#DCE4EA}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#087F98;text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1120px,92%);margin:auto}.hero{background:var(--navy);color:white;padding:44px 0;border-bottom:5px solid var(--gold)}.eyebrow{text-transform:uppercase;letter-spacing:.12em;color:#E7C77F;font-size:.78rem;font-weight:800}.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:.4rem 0}.hero p{color:#D4DEE7;max-width:760px}.toplink{color:#9DEAF5;font-weight:700}.toolbar{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}.filter{border:1px solid #B8C5CF;border-radius:20px;padding:8px 14px;background:white;color:var(--navy);font:inherit;font-weight:700;cursor:pointer}.filter[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:50px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:23px;display:flex;flex-direction:column;gap:10px}.card h2{margin:0;color:var(--navy);font-size:1.25rem}.subtitle{margin:-8px 0 0;color:var(--muted);font-weight:650}.meta{display:flex;flex-wrap:wrap;gap:7px}.tag{background:#E8F7FA;color:#075E70;border-radius:5px;padding:3px 8px;font-size:.8rem}.status{background:#FFF7E8;color:#75520C}.proof{border-left:4px solid var(--gold);background:#FFF9ED;padding:12px 14px;border-radius:4px}.tech{color:var(--muted);font-size:.9rem}.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:auto;padding-top:8px}.links a{font-weight:750}.empty{color:var(--muted);padding:20px}.lang{display:flex;gap:8px;justify-content:flex-end}.lang button{background:transparent;border:1px solid #718394;color:white;padding:6px 11px;border-radius:6px;font-weight:800}.lang button[aria-pressed=true]{background:var(--gold);color:var(--navy)}footer{background:var(--navy);color:#D4DEE7;padding:22px 0;font-size:.9rem}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding:32px 0}.card{padding:18px}.lang{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="lang" aria-label="Language selector"><button id="fr" aria-pressed="true">FR</button><button id="en" aria-pressed="false">EN</button></div>
+<div class="eyebrow" data-fr="Portfolio professionnel" data-en="Professional portfolio">Portfolio professionnel</div>
+<h1 data-fr="Projets & réalisations" data-en="Projects & work">Projets & réalisations</h1>
+<p data-fr="Un catalogue évolutif des projets, initiatives et explorations. Chaque fiche distingue le rôle, le périmètre présenté, le statut et les preuves disponibles." data-en="An evolving catalogue of projects, initiatives, and explorations. Each entry distinguishes role, described scope, status, and available evidence.">Un catalogue évolutif des projets, initiatives et explorations. Chaque fiche distingue le rôle, le périmètre présenté, le statut et les preuves disponibles.</p>
+<a class="toplink" href="./index.html" data-fr="← Retour au portfolio" data-en="← Back to portfolio">← Retour au portfolio</a>
+</div></header>
+<main class="wrap">
+<div class="toolbar" role="group" aria-label="Project filters">
+<button class="filter" data-filter="all" aria-pressed="true" data-fr="Tous" data-en="All">Tous</button>
+<button class="filter" data-filter="software" aria-pressed="false" data-fr="Logiciels" data-en="Software">Logiciels</button>
+<button class="filter" data-filter="ecommerce" aria-pressed="false" data-fr="E-commerce" data-en="E-commerce">E-commerce</button>
+<button class="filter" data-filter="company" aria-pressed="false" data-fr="Entreprise" data-en="Company">Entreprise</button>
+<button class="filter" data-filter="innovation" aria-pressed="false" data-fr="Innovation" data-en="Innovation">Innovation</button>
+</div>
+<div class="grid" id="project-list">
+{% for project in site.data.projects %}
+<article class="card" data-category="{{ project.category | escape }}">
+<div class="meta"><span class="tag status" data-fr="{% if project.status == 'development' %}En développement{% elsif project.status == 'prototype' %}Prototype{% elsif project.status == 'ongoing' %}Activité continue{% elsif project.status == 'initiative' %}Initiative / projet{% else %}{{ project.status | escape }}{% endif %}" data-en="{% if project.status == 'development' %}In development{% elsif project.status == 'prototype' %}Prototype{% elsif project.status == 'ongoing' %}Ongoing activity{% elsif project.status == 'initiative' %}Initiative / venture{% else %}{{ project.status | escape }}{% endif %}">{% if project.status == 'development' %}En développement{% elsif project.status == 'prototype' %}Prototype{% elsif project.status == 'ongoing' %}Activité continue{% elsif project.status == 'initiative' %}Initiative / projet{% else %}{{ project.status | escape }}{% endif %}</span><span class="tag">{{ project.period | escape }}</span></div>
+<h2>{{ project.title | escape }}</h2>
+<p class="subtitle">{{ project.subtitle | escape }}</p>
+<p data-fr="{{ project.summary_fr | escape }}" data-en="{{ project.summary_en | escape }}">{{ project.summary_fr | escape }}</p>
+<p><strong data-fr="Rôle :" data-en="Role:">Rôle :</strong> {{ project.role | escape }}</p>
+<div class="proof" data-fr="{{ project.proof_fr | escape }}" data-en="{{ project.proof_en | escape }}">{{ project.proof_fr | escape }}</div>
+{% if project.technologies and project.technologies.size > 0 %}<div class="tech"><strong data-fr="Technologies :" data-en="Technologies:">Technologies :</strong> {% for tech in project.technologies %}<span>{{ tech | escape }}{% unless forloop.last %} · {% endunless %}</span>{% endfor %}</div>{% endif %}
+{% if project.links and project.links.size > 0 %}<div class="links">{% for link in project.links %}<a href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }} ↗</a>{% endfor %}</div>{% endif %}
+</article>
+{% endfor %}
+</div>
+<p id="empty-state" class="empty" hidden data-fr="Aucun projet dans cette catégorie pour le moment." data-en="No projects in this category yet.">Aucun projet dans cette catégorie pour le moment.</p>
+</main>
+<footer><div class="wrap">© Cherif Alioune Diatta · HardSoft Technologies · Dakar, Sénégal</div></footer>
+<script>
+const langButtons={fr:document.getElementById('fr'),en:document.getElementById('en')};
+function setLang(lang){document.documentElement.lang=lang;document.querySelectorAll('[data-'+lang+']').forEach(el=>{el.textContent=el.getAttribute('data-'+lang)});Object.keys(langButtons).forEach(key=>langButtons[key].setAttribute('aria-pressed',String(key===lang)));}
+langButtons.fr.addEventListener('click',()=>setLang('fr'));langButtons.en.addEventListener('click',()=>setLang('en'));
+const filters=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('[data-category]')],empty=document.getElementById('empty-state');
+filters.forEach(button=>button.addEventListener('click',()=>{const selected=button.dataset.filter;filters.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));let visible=0;cards.forEach(card=>{const show=selected==='all'||card.dataset.category===selected;card.hidden=!show;if(show)visible++;});empty.hidden=visible!==0;}));
+</script>
+</body>
+</html>
